@@ -9,9 +9,9 @@ I do more with less.
 - [axon](https://github.com/atakang7/axon) — Go runtime for LLM agents
 
 <!-- BLOG-POST-LIST:START -->
+- [I broke my cluster 192 times to see if AI can hold the pager](https://atakangul.com/blogs/i-broke-my-cluster-192-times/)
 - [A CI identity that can only dry-run](https://atakangul.com/blogs/ci-identity-dry-run-only/)
 - [Dual-booting Windows next to an encrypted Ubuntu](https://atakangul.com/blogs/dual-boot-windows-encrypted-ubuntu/)
-- [PrivateLink across two AWS accounts](https://atakangul.com/blogs/aws-secure-communication-privatelink/)
 <!-- BLOG-POST-LIST:END -->
 
 [atakangul.com](https://atakangul.com) · [LinkedIn](https://www.linkedin.com/in/atakan-gul)
