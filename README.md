@@ -9,9 +9,9 @@ I do more with less.
 - [axon](https://github.com/atakang7/axon) — Go runtime for LLM agents
 
 <!-- BLOG-POST-LIST:START -->
+- [Same cache hits, 1.7x the price](https://atakangul.com/blogs/prompt-caching-openrouter-routing/)
 - [Every road needs an owner and live rules](https://atakangul.com/blogs/every-road-needs-an-owner/)
 - [I broke my cluster 192 times to see if AI can hold the pager](https://atakangul.com/blogs/i-broke-my-cluster-192-times/)
-- [A CI identity that can only dry-run](https://atakangul.com/blogs/ci-identity-dry-run-only/)
 <!-- BLOG-POST-LIST:END -->
 
 [atakangul.com](https://atakangul.com) · [LinkedIn](https://www.linkedin.com/in/atakan-gul)
