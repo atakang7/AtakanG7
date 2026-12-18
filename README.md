@@ -9,9 +9,9 @@ I do more with less.
 - [axon](https://github.com/atakang7/axon) — Go runtime for LLM agents
 
 <!-- BLOG-POST-LIST:START -->
+- [Where did my attention go?](https://atakangul.com/blogs/where-did-my-attention-go/)
 - [Wanting Needs a Gap](https://atakangul.com/blogs/perfect-machines/)
 - [Same cache hits, 1.7x the price](https://atakangul.com/blogs/prompt-caching-openrouter-routing/)
-- [Every road needs an owner and live rules](https://atakangul.com/blogs/every-road-needs-an-owner/)
 <!-- BLOG-POST-LIST:END -->
 
 [atakangul.com](https://atakangul.com) · [LinkedIn](https://www.linkedin.com/in/atakan-gul)
